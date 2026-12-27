@@ -4,15 +4,21 @@
 
 Project Engineer at Emerson, building real-time monitoring systems and digital twins for pipeline network projects of strategic importance to the global midstream oil and gas value chain.
 
-Building industrial-grade AI & ML powered workflows, chatbots and models that learn patterns from process and equipment data to detect anomalies, predict events and provide context to operators and users across the automation pyramid, and integrating them within on-site SCADA/PI Historian/MES/monitoring, within IT/OT architectures as well as possible prototypes for Emerson software suite. 
+Building industrial-grade AI & ML powered workflows, chatbots and models that learn patterns from process and equipment data to detect anomalies, predict events and provide context to operators and users across the automation pyramid, and integrating them within on-site SCADA/PI Historian/MES/monitoring, within IT/OT architectures as well as possible prototypes for Emerson software suite*. 
 
 Currently exploring OPC UA, IEC 62443 and anomaly detection using AI.
 
 Tools 
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,github,vscode" height="40" alt="Python, GitHub, VS Code" />
+<p align="center">
+  <img src="https://cdn.simpleicons.org/python" height="40" alt="Python" />
+  <img src="https://cdn.simpleicons.org/github" height="40" alt="GitHub" />
+  <img src="https://cdn.simpleicons.org/visualstudiocode" height="40" alt="VS Code" />
   <img src="https://cdn.simpleicons.org/claude" height="40" alt="Claude" />
   <img src="https://cdn.simpleicons.org/claudecode" height="40" alt="Claude Code" />
   <img src="https://cdn.simpleicons.org/googlecolab" height="40" alt="Google Colab" />
+</p>
+
+<p align="center">
+  <sub><i>© 2026 Arun Lanka. All rights reserved. Reproduction prohibited without approval.</i></sub>
 </p>
