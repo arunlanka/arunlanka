@@ -1,18 +1,18 @@
 <div align="center">
-  <img src="banner-v2.png" alt="Arun - Pipeline Digital Twins and Industrial AI" width="100%">
+  <img src="arunlanka_bannerv1.png" width="100%">
 </div>
 
-Project Engineer at Emerson, building pipeline digital twins and monitoring systems for projects of strategic importance to the global oil and gas value chain.
+Project Engineer at Emerson, building real-time monitoring systems and digital twins for pipeline network projects of strategic importance to the global midstream oil and gas value chain.
 
-Building industrial-grade AI/ML systems, including chatbots, anomaly detection, predictive analysis of industrial processes, and models that learn patterns from process data, and to integrate them within on-site SCADA/PI historian architecture and IT/OT and cybersecurity compliance requirements.
+Building industrial-grade AI & ML powered workflows, chatbots and models that learn patterns from process and equipment data to detect anomalies, predict events and provide context to operators and users across the automation pyramid, and integrating them within on-site SCADA/PI Historian/MES/monitoring, within IT/OT architectures as well as possible prototypes for Emerson software suite. 
 
-Currently exploring OPC UA, IEC 62443, Anomaly detection using AI. 
+Currently exploring OPC UA, IEC 62443 and anomaly detection using AI.
 
-Let's connect !
+Tools 
 
-[![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arunlanka)
-
-Tools
-
-[![Tools](https://skillicons.dev/icons?i=python,git,github,vscode)](https://skillicons.dev)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,github,vscode" height="40" alt="Python, GitHub, VS Code" />
+  <img src="https://cdn.simpleicons.org/claude" height="40" alt="Claude" />
+  <img src="https://cdn.simpleicons.org/claudecode" height="40" alt="Claude Code" />
+  <img src="https://cdn.simpleicons.org/googlecolab" height="40" alt="Google Colab" />
+</p>
