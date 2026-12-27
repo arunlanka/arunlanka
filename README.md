@@ -8,8 +8,6 @@ Building industrial-grade AI & ML powered workflows, chatbots and models that le
 
 Currently exploring OPC UA, IEC 62443 and anomaly detection using AI.
 
-Tools 
-
 <p align="center">
   <img src="https://cdn.simpleicons.org/python" height="40" alt="Python" />
   <img src="https://cdn.simpleicons.org/github" height="40" alt="GitHub" />
@@ -18,6 +16,8 @@ Tools
   <img src="https://cdn.simpleicons.org/claudecode" height="40" alt="Claude Code" />
   <img src="https://cdn.simpleicons.org/googlecolab" height="40" alt="Google Colab" />
 </p>
+
+
 
 <p align="center">
   <sub><i>© 2026 Arun Lanka. All rights reserved. Reproduction prohibited without approval.</i></sub>
